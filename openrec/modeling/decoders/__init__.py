@@ -30,6 +30,11 @@ class_to_module = {
     'DptrParseq': '.dptr_parseq_clip_b_decoder',
     'MDiffDecoder': '.mdiff_decoder',
     'ScriptMoEDecoder': '.scriptmoe_decoder',
+    'DenseARDecoder': '.dense_ar_decoder',
+    'ModernARDecoder': '.modern_ar_decoder',
+    'ModernGTCDecoder': '.modern_gtc_decoder',
+    'ModernSMTRDecoder': '.modern_gtc_decoder',
+    'ModernRCTCDecoder': '.modern_gtc_decoder',
 }
 
 

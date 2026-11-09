@@ -1,9 +1,28 @@
-imgaug
-lmdb
-numpy
-opencv-python
-pyclipper
-pyyaml
-rapidfuzz
+# =====================================================================
+#  OpenOCRv2 training requirements
+#  识别与检测共用一套依赖，分两段列出以便按需安装。
+# =====================================================================
+
+# ---------- 基础 ----------
+torch>=2.2
+torchvision>=0.17
+numpy>=1.24
+PyYAML>=6.0
+
+# ---------- 识别（OpenOCRv2-Rec） ----------
+Pillow>=10.0
+opencv-python>=4.8
+lmdb>=1.4
+rapidfuzz>=3.0
 regex
-tqdm
+editdistance
+imgaug>=0.4
+tqdm>=4.65
+
+# ---------- 检测（OpenOCRv2-Det） ----------
+# HGNetv2 的特征结构按 timm 1.0.30 核对，其他版本可能改变模块命名。
+timm==1.0.30
+scipy>=1.10
+shapely>=2.0
+pyarrow>=14.0
+opencv-python-headless>=4.8

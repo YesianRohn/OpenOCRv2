@@ -3,8 +3,9 @@ import copy
 __all__ = ['build_post_process']
 
 from .db_postprocess import DBPostProcess
+from .lra_postprocess import LRAPostProcess
 
-support_dict = ['DBPostProcess']
+support_dict = ['DBPostProcess', 'LRAPostProcess']
 
 
 def build_post_process(config, global_config=None):

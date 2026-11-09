@@ -1,0 +1,28 @@
+# OpenOCR 风格架构配置。
+# 用于按 opendet 注册表构建模型、损失与后处理，不用于本仓库的训练脚本。
+# 训练使用同目录下的 openocrv2_det.json 与 tools/train_openocrv2_det.py。
+
+Architecture:
+  model_type: det
+  Backbone:
+    name: HGNetV2
+    variant: hgnetv2_b4
+    deformable: true
+    norm_eval: false
+  Neck:
+    name: LRAProjection
+    out_channels: 256
+  Head:
+    name: LRAHead
+    num_coefficients: 14
+    upsample: 4
+
+Loss:
+  name: LRALoss
+  basis_path: assets/lra_totaltext_14.npz
+  stride: 4
+
+PostProcess:
+  name: LRAPostProcess
+  basis_path: assets/lra_totaltext_14.npz
+  stride: 4
