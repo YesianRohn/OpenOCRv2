@@ -1,4 +1,6 @@
-# 合并回 OpenOCR 上游
+# OpenOCR 上游集成记录
+
+> 以下是初始版本的历史合并笔记。独立使用本项目时，请直接参考[快速开始](./QUICKSTART.md)、[检测训练](./configs/det/openocrv2/)和[识别训练](./configs/rec/openocrv2/)。上游集成的实际改动见 [Topdu/OpenOCR#229](https://github.com/Topdu/OpenOCR/pull/229)。
 
 本仓库以 OpenOCR 为底，改动分成两类。新增文件直接拷贝。已有文件只改了五个
 注册表 `__init__.py`，逐个应用下面的补丁即可。除此之外没有删除或改写上游

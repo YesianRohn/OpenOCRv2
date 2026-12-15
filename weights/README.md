@@ -1,20 +1,23 @@
-# weights
+# OpenOCRv2 Weights
 
-检测训练的预训练主干放在这里，文件名固定为
-`hgnetv2_b4_dcn_ssld_stage2.pt`。仓库不收录二进制权重，需要在使用前导出一份。
+For inference, load the [released models](https://huggingface.co/Yesianrohn/OpenOCRv2) with Transformers. See the [Quick Start](../QUICKSTART.md) for full-image OCR, detection, and recognition.
+
+| Component | Hugging Face subfolder |
+| :--- | :--- |
+| Text detector | [det](https://huggingface.co/Yesianrohn/OpenOCRv2/tree/main/det) |
+| Autoregressive recognizer | [rec_ar](https://huggingface.co/Yesianrohn/OpenOCRv2/tree/main/rec_ar) |
+| CTC recognizer | [rec_ctc](https://huggingface.co/Yesianrohn/OpenOCRv2/tree/main/rec_ctc) |
+
+## Detector training
+
+The [detector training guide](../configs/det/openocrv2/) uses this directory for the initial HGNetV2-B4 backbone. From the repository root, run the following command once.
 
 ```bash
-cd OpenOCRv2
 python tools/prepare_backbone.py \
     --backbone hgnetv2_b4 --deformable \
     --output weights/hgnetv2_b4_dcn_ssld_stage2.pt
 ```
 
-脚本会下载 timm 的 `hgnetv2_b4.ssld_stage2_ft_in1k`，截掉最后的 stage 与分类头，
-插入两个零初始化的 DCNv2 残差瓶颈，然后写出完整状态。导出文件包含 430 个
-tensor，其中 390 个来自预训练，40 个来自新增分支。
+The script loads `hgnetv2_b4.ssld_stage2_ft_in1k` from timm, removes the final stage and classification head, and adds two deformable residual adapters initialized as identity mappings. It refuses to overwrite an existing output file.
 
-导出文件一旦存在就不会被覆盖。换输出路径或先手动删除。
-
-训练时通过 `--backbone-weights` 传入该文件。只给配置而不给权重就是随机初始化，
-脚本不会自动下载。续训（`--resume`）不要再传 `--backbone-weights`。
+Pass the exported path to `--backbone-weights` for a new detection run. Use `--resume` with a training checkpoint to continue a previous run.
