@@ -15,6 +15,8 @@ The examples load model code and weights from [Yesianrohn/OpenOCRv2](https://hug
 
 ## 2. Text Detection + Recognition (OCR)
 
+Both the AR and CTC recognizers support **229 languages across 10 scripts**. You can use either recognizer without specifying the input language.
+
 Replace `page.jpg` with a scene photograph or document. The detector takes an RGB image. The OCR pipeline crops the text regions and passes them to the recognizer.
 
 ```python

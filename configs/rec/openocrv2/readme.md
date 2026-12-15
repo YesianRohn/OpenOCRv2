@@ -4,7 +4,7 @@
 
 ## 1. Introduction
 
-Both recognizers build on [SVTRv2](https://arxiv.org/abs/2411.15858). The [visual encoder](../../../openrec/modeling/encoders/svtrv2_modern.py) uses local convolutional blocks followed by global attention. The AR decoder reads two-dimensional features one token at a time. The CTC variant pools features along the height and predicts all positions in parallel. The two models are trained independently.
+Both the AR and CTC recognizers support **229 languages across 10 scripts**. The two models build on [SVTRv2](https://arxiv.org/abs/2411.15858). The [visual encoder](../../../openrec/modeling/encoders/svtrv2_modern.py) uses local convolutional blocks followed by global attention. The AR decoder reads two-dimensional features one token at a time. The CTC variant pools features along the height and predicts all positions in parallel. The two models are trained independently.
 
 | Model | Decoder | Parameters | Training configuration | Weights |
 | :--- | :--- | ---: | :--- | :--- |

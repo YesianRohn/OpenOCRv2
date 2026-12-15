@@ -16,7 +16,7 @@ English | [简体中文](./README_ch.md)
 
 ______________________________________________________________________
 
-**OpenOCRv2** is a general OCR system developed by the [OpenOCR Team](https://github.com/Topdu/OpenOCR) at Fudan University. It locates text in an image and returns a transcription, a polygon, and confidence scores for each text region. Both pipelines have fewer than 50M parameters.
+**OpenOCRv2** is a general OCR system developed by the [OpenOCR Team](https://github.com/Topdu/OpenOCR) at Fudan University. Both the AR and CTC recognizers support **229 languages across 10 scripts**. The system locates text in an image and returns a transcription, a polygon, and confidence scores for each text region. Both pipelines have fewer than 50M parameters.
 
 This standalone repository provides the training code and configurations for the detector and both recognizers. You can run the [pretrained models](https://huggingface.co/Yesianrohn/OpenOCRv2) directly with Transformers. Training and inference work without a separate OpenOCR checkout.
 
@@ -32,6 +32,7 @@ Choose [AR](https://huggingface.co/Yesianrohn/OpenOCRv2/tree/main/rec_ar) for hi
 
 ## Features
 
+- **Multilingual OCR.** OpenOCRv2 supports Latin, Cyrillic, Chinese (Simplified and Traditional), Japanese, Korean, Arabic, Devanagari (Hindi), Bengali (Bangla), Thai, and Tibetan. You can read multiple languages in the same image without switching models or specifying a language.
 - **Text detection.** OpenOCRv2-Det builds on [LRANet](https://arxiv.org/abs/2306.15142) and [Prism](https://arxiv.org/abs/2611.26254). It represents text contours with a small set of coefficients and learns from both dense and sparse supervision.
 - **Text recognition.** The two recognizers extend [SVTRv2](https://arxiv.org/abs/2411.15858). They use the same visual encoder design and are trained independently. AR decodes one token at a time. CTC predicts character distributions in parallel.
 - **Training data.** The data engine aligns predictions from three annotators. It retains valid regions for detection and uses crops with consensus transcriptions for recognition. From 12.32M unlabeled images, it produces 8.89M detection images and 67.26M recognition crops.
