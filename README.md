@@ -5,6 +5,7 @@
 <h5 align="center"> If you find this project useful, please give us a star 🌟 </h5>
 
 <a href="https://arxiv.org/abs/2612.19433"><img alt="arXiv 2612.19433" src="https://img.shields.io/badge/arXiv-2612.19433-b31b1b.svg?logo=arxiv"></a>
+<a href="https://huggingface.co/spaces/hugging-apps/openocrv2"><img alt="Live Demo" src="https://img.shields.io/badge/Spaces-Try%20Demo-ff9d00?logo=huggingface"></a>
 <a href="https://huggingface.co/Yesianrohn/OpenOCRv2"><img alt="Hugging Face models" src="https://img.shields.io/badge/Hugging%20Face-Models-FFD21E?logo=huggingface"></a>
 <a href="https://huggingface.co/datasets/Yesianrohn/OpenOCRv2-Eval"><img alt="Evaluation data" src="https://img.shields.io/badge/Hugging%20Face-Evaluation%20Data-FFD21E?logo=huggingface"></a>
 <a href="https://huggingface.co/spaces/Yesianrohn/OpenOCRv2-Eval-Viewer"><img alt="Leaderboard and viewer" src="https://img.shields.io/badge/Spaces-Leaderboard-6c63ff?logo=huggingface"></a>
@@ -26,7 +27,7 @@ This standalone repository provides the training code and configurations for the
 
 ## 🚀 [Quick Start](./QUICKSTART.md)
 
-⚡\[[Paper](https://arxiv.org/abs/2612.19433)\] \[[Models](https://huggingface.co/Yesianrohn/OpenOCRv2)\] \[[Detection Training](./configs/det/openocrv2/)\] \[[Recognition Training](./configs/rec/openocrv2/)\] \[[Evaluation Data](https://huggingface.co/datasets/Yesianrohn/OpenOCRv2-Eval)\] \[[Leaderboard & Viewer](https://huggingface.co/spaces/Yesianrohn/OpenOCRv2-Eval-Viewer)\]
+⚡\[[Paper](https://arxiv.org/abs/2612.19433)\] \[[Live Demo](https://huggingface.co/spaces/hugging-apps/openocrv2)\] \[[Models](https://huggingface.co/Yesianrohn/OpenOCRv2)\] \[[Detection Training](./configs/det/openocrv2/)\] \[[Recognition Training](./configs/rec/openocrv2/)\] \[[Evaluation Data](https://huggingface.co/datasets/Yesianrohn/OpenOCRv2-Eval)\] \[[Leaderboard & Viewer](https://huggingface.co/spaces/Yesianrohn/OpenOCRv2-Eval-Viewer)\]
 
 Choose [AR](https://huggingface.co/Yesianrohn/OpenOCRv2/tree/main/rec_ar) for higher recognition accuracy or [CTC](https://huggingface.co/Yesianrohn/OpenOCRv2/tree/main/rec_ctc) for lower latency. The [inference guide](./QUICKSTART.md) covers full-image OCR, text detection, and recognition of cropped text lines.
 

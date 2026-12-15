@@ -2,6 +2,8 @@
 
 \[[English](./README.md)\] \[[简体中文](./README_ch.md)\] \[[Models](https://huggingface.co/Yesianrohn/OpenOCRv2)\] \[[Leaderboard](https://huggingface.co/spaces/Yesianrohn/OpenOCRv2-Eval-Viewer)\]
 
+[Try OpenOCRv2 on Hugging Face Spaces](https://huggingface.co/spaces/hugging-apps/openocrv2). Upload an image or select an example, choose AR or CTC, and click **Run OCR** to see the detected regions and recognized text. Thanks to Poli from Hugging Face for building the demo.
+
 ## 1. Installation
 
 For inference, use a fresh Python 3.11 environment. The following versions were tested on CPU. For CUDA, install the matching [PyTorch build](https://pytorch.org/get-started/locally/) first and skip the first command.

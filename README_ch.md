@@ -5,6 +5,7 @@
 <h5 align="center"> 如果本项目对您有帮助，欢迎点亮 Star 🌟 </h5>
 
 <a href="https://arxiv.org/abs/2612.19433"><img alt="arXiv 2612.19433" src="https://img.shields.io/badge/arXiv-2612.19433-b31b1b.svg?logo=arxiv"></a>
+<a href="https://huggingface.co/spaces/hugging-apps/openocrv2"><img alt="在线体验" src="https://img.shields.io/badge/Spaces-Try%20Demo-ff9d00?logo=huggingface"></a>
 <a href="https://huggingface.co/Yesianrohn/OpenOCRv2"><img alt="Hugging Face models" src="https://img.shields.io/badge/Hugging%20Face-Models-FFD21E?logo=huggingface"></a>
 <a href="https://huggingface.co/datasets/Yesianrohn/OpenOCRv2-Eval"><img alt="Evaluation data" src="https://img.shields.io/badge/Hugging%20Face-Evaluation%20Data-FFD21E?logo=huggingface"></a>
 <a href="https://huggingface.co/spaces/Yesianrohn/OpenOCRv2-Eval-Viewer"><img alt="Leaderboard and viewer" src="https://img.shields.io/badge/Spaces-Leaderboard-6c63ff?logo=huggingface"></a>
@@ -26,7 +27,7 @@ ______________________________________________________________________
 
 ## 🚀 [快速开始](./QUICKSTART.md)
 
-⚡\[[技术报告](https://arxiv.org/abs/2612.19433)\] \[[模型下载](https://huggingface.co/Yesianrohn/OpenOCRv2)\] \[[检测训练](./configs/det/openocrv2/)\] \[[识别训练](./configs/rec/openocrv2/)\] \[[评测数据](https://huggingface.co/datasets/Yesianrohn/OpenOCRv2-Eval)\] \[[排行榜与可视化](https://huggingface.co/spaces/Yesianrohn/OpenOCRv2-Eval-Viewer)\]
+⚡\[[技术报告](https://arxiv.org/abs/2612.19433)\] \[[在线体验](https://huggingface.co/spaces/hugging-apps/openocrv2)\] \[[模型下载](https://huggingface.co/Yesianrohn/OpenOCRv2)\] \[[检测训练](./configs/det/openocrv2/)\] \[[识别训练](./configs/rec/openocrv2/)\] \[[评测数据](https://huggingface.co/datasets/Yesianrohn/OpenOCRv2-Eval)\] \[[排行榜与可视化](https://huggingface.co/spaces/Yesianrohn/OpenOCRv2-Eval-Viewer)\]
 
 优先考虑识别精度时可选择 [AR](https://huggingface.co/Yesianrohn/OpenOCRv2/tree/main/rec_ar)，需要更低的推理延迟时可选择 [CTC](https://huggingface.co/Yesianrohn/OpenOCRv2/tree/main/rec_ctc)。[推理指南](./QUICKSTART.md)提供整图 OCR、单独文本检测和裁剪图识别的示例。
 
