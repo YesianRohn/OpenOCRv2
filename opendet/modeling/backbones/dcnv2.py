@@ -1,5 +1,6 @@
 """Modulated deformable convolution used by the HGNetv2 residual adapters."""
 
+import torch
 from torch import nn
 from torchvision.ops import deform_conv2d
 

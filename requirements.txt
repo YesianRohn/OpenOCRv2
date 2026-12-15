@@ -6,12 +6,13 @@
 # ---------- 基础 ----------
 torch>=2.2
 torchvision>=0.17
-numpy>=1.24
+# imgaug 0.4 requires NumPy 1.x and a compatible OpenCV build.
+numpy>=1.24,<2
+opencv-python>=4.8,<4.12
 PyYAML>=6.0
 
 # ---------- 识别（OpenOCRv2-Rec） ----------
 Pillow>=10.0
-opencv-python>=4.8
 lmdb>=1.4
 rapidfuzz>=3.0
 regex
@@ -25,4 +26,4 @@ timm==1.0.30
 scipy>=1.10
 shapely>=2.0
 pyarrow>=14.0
-opencv-python-headless>=4.8
+pyclipper>=1.3
